@@ -44,7 +44,7 @@
     "framer-motion": "^12.23.24",
     "html2pdf.js": "^0.12.1",
     "lucide-react": "^0.548.0",
-    "mammoth": "^1.11.0",
+    "mammoth": "^1.12.3",
     "next": "14.2.5",
     "pdfjs-dist": "^3.11.174",
     "prom-client": "^15.1.3",
